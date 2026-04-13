@@ -3,16 +3,28 @@
         <title>Lab 7 - Book Search</title>
     </head>
 
-    <body>
+    <body border="1">
         <h1>Let's Lookup some Books</h1>
 
         <form id="Fsearch">
             <h3>plase enter a book name:</h3>
             <input type="search" id="bsearch">
-            <button type="submit" id="search">Search</button>
+            <button type="submit">Search</button>
         </form>
 
-        <p id ="load" style="display: none;"> Loading</p>
+        <h2 id ="load" style="display: none;"> Please wait while we load the books</h2>
+
+        <!-- here is my result table-->
+         <table  id="result" style="display: none;">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>author</th>
+                </tr>
+            </thead>
+            <tbody id="bodyResult"></tbody>
+         </table>
+         <script src="lab7.js"></script>
 
     </body>
 </html>
